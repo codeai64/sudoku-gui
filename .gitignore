@@ -1,0 +1,13 @@
+.venv/
+.buildozer/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.swp
+*.log
+*.sqlite3
+*.db
+.DS_Store
+.idea/
+.vscode/
